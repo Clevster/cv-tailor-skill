@@ -1,0 +1,4 @@
+interface:
+  display_name: "CV Tailor"
+  short_description: "Tailor your CV to a job, truthfully"
+  default_prompt: "Use $cv-tailor to tailor my CV to this job advert."
